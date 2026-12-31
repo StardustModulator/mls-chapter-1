@@ -1,0 +1,6 @@
+// Captions for the films, in seconds. The same words are spoken on the soundtrack.
+export default {
+  prologue: [[0.9, 4.6, 'This is an ordinary glass.'], [5.4, 8.8, 'And this is a machine that can lift it.'], [9.8, 15.0, 'It is strong. It is exact. It goes where it is told.'], [15.8, 18.7, 'But it cannot feel the glass.'], [24.8, 29.3, 'So how do you teach a machine to hold a glass?']],
+  walk: [[0.5, 5.8, 'Radioactive work. So the person stays behind a wall, and a second hand copies theirs.'], [6.5, 11.8, 'Nobody can copy all day. So the arm learns to replay a program.'], [12.5, 17.8, 'Could a machine carry us over rough ground? This one tries, on four legs.'], [18.5, 23.8, 'Then computers take over the control, and the loads get heavy.'], [24.5, 29.8, 'A smaller arm arrives, about the size of yours, for putting things together.'], [30.5, 35.8, 'This one is soft sideways and stiff downward. Good for pushing parts into holes.'], [36.5, 41.8, 'Here the gears are gone. The motors turn the joints directly.'], [42.5, 47.6, 'And on six legs, robots begin to leave the factory.']],
+  finale: [[0.5, 4.4, 'First, shape the hand, before it touches anything.'], [5.0, 8.9, 'Then feel for the glass, one finger at a time.'], [9.5, 13.6, 'Squeeze just enough. And lift.'], [14.5, 18.0, 'Turn it. Nothing slips.'], [19.0, 23.0, 'And put it down again, whole.']],
+};

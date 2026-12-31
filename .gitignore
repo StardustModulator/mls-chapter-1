@@ -1,0 +1,12 @@
+node_modules/
+dist/
+Reach/
+.w/
+shots/
+research/
+assets/
+AUTHORING.md
+LESSONS.md
+__pycache__/
+.DS_Store
+.claude/
